@@ -1,0 +1,3 @@
+scenario,direction,total_dikirim,total_diterima,rerata_keberhasilan_pct,rerata_loss_pct,rerata_e2e_delay_s,rerata_conv_delay_s,cpu_rerata_pct,cpu_puncak_pct,cpu_p95_pct,mem_rerata_mb,mem_puncak_mb,mem_p95_mb
+R1,M2C,550,280,70.0,30.0,0.0819,0.0063,0.463,4.7,1.731,28.32,29.96,28.427
+R2,C2M,603,445,73.7528,26.2472,0.4586,0.0003,0.422,3.1,1.732,27.888,28.19,27.936

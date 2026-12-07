@@ -1,0 +1,5 @@
+direction,rate_target,artikel_delay_s,artikel_rtt_s,artikel_loss_pct,avg_conv_delay_s,avg_e2e_delay_s,conversion_loss_pct,cpu_mean_pct
+M2C,10,52.43407,52.9,0.0,0.005929,0.03628,0.0,3.67
+M2C,20,53.11167,53.5,0.0,0.007102,0.221078,0.5,8.41
+C2M,10,0.179852,0.1,92.53731,0.001072,0.085653,89.5,0.67
+C2M,20,0.182637,0.1,95.52239,0.001312,0.053966,95.0,0.6
